@@ -1,0 +1,44 @@
+# ## C# / .NET / Visual Studio ##
+
+# Wykluczenia specyficzne dla systemu operacyjnego
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Wykluczenia specyficzne dla Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vspscc
+*.vssscc
+.vs/
+project.lock.json
+project.assets.json
+
+# Wykluczenia kompilacji
+[Bb]in/
+[Oo]bj/
+[Rr]elease/
+[Dd]ebug/
+
+# Wykluczenia pakietów NuGet
+*.nupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Wykluczenia plików generowanych
+*.generated.cs
+*.g.cs
+*.g.i.cs
+
+# Wykluczenia IDE (Rider / VS Code)
+.idea/
+.vscode/
+
+# Pliki logów
+*.log
+*.err
